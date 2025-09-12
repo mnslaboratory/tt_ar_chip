@@ -70,8 +70,8 @@ module memory(
             memory[37] = 8'b0000_0001;
             memory[38] = 8'b0;
             memory[39] = 8'b0000_0100;
-            memory[40] = 8'b1111_0100;
-            memory[41] = 8'b0000_0001;
+            memory[40] = 8'b0101_1000;
+            memory[41] = 8'b0000_0010;
             memory[42] = 8'b0;
             memory[43] = 8'b0;
             memory[44] = 8'b0110_0000;
@@ -105,8 +105,8 @@ module memory(
             memory[72] = 8'b1100_0110;
             memory[73] = 8'b0010_1101;
             memory[74] = 8'b0;
-            memory[75] = 8'b0;
-            memory[76] = 8'h01;
+            memory[75] = 8'b1100_1000;
+            memory[76] = 8'h00;
             memory[77] = 8'b1011_0010;
             memory[78] = 8'b0000_0001;
             memory[79] = 8'b0110_1000;
