@@ -1,7 +1,7 @@
 # Tiny Tapeout project information
 project:
   title:        "AR Chip"      # Project title
-  author:       "Gelisim University"      # Your name
+  author:       "S. GONEN, D. GOKCEN, K. INCIKLI, Y. YAREN, F. ALYANAK"      # Your name
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
   description:  "An experimental design for  AR."      # One line description of what your project does
   language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
