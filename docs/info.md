@@ -1,10 +1,13 @@
 
 ## How it works
 
-This project is a experimental controller for robot, enables communication with sensors and path tracking algorithm.
+This project is an experimental controller for an autonomous robot, enabling sensor communication and path tracking.
+
 ## How to test
 
-Connect external sensors as given in pinout and power on.
+Connect the external sensors as specified in the pinout. Connect the gyro via I2C at 100 kHz and UART at 9600 baud. Then power on and set `robot_enable` to 1.
+
 ## External hardware
 
-Gyro Sensor Proximity Sensor
+Connect the gyro sensor to I2C SDA and SCL.  
+Connect the proximity sensor to echo_rx and trig_tx.
